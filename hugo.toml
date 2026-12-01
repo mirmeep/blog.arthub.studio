@@ -41,11 +41,11 @@ summarylength = 10
   author                = "StaticMania"
 
   [params.coupon]
-    coupon_show    = false
-    coupon_percent = "10% OFF"
-    coupon_product = "Thanksgiving Posters"
-    coupon_code    = "69420"
-    coupon_exp     = "November 28, 2026 12:00:00"
+    coupon_show    = true
+    coupon_percent = "15% OFF"
+    coupon_product = "any purchase"
+    coupon_code    = "JOY15"
+    coupon_exp     = "December 27, 2026 23:59:59"
 
   # Contact Form
   [params.contactForm]
