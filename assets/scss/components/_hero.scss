@@ -1,6 +1,5 @@
 .site-hero{
-  padding-left: 2em;
-  padding-right: 2em;
+  padding: 2em;
   &-img-container{
     display: flex;
     justify-content: center;
@@ -12,7 +11,7 @@
   }
   .hero-text {
     .site-cta-buttons {
-      padding-bottom: 5em;
+      // padding-bottom: 5em;
     }
     text-align: center;
     h1{
