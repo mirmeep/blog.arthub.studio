@@ -132,9 +132,9 @@ summarylength = 10
       # [[params.footer.sitemap.link]]
       #   name = "Blog"
       #   url  = "blog"
-      [[params.footer.sitemap.link]]
-        name = "Artists"
-        url  = "portfolio"
+      # [[params.footer.sitemap.link]]
+      #   name = "Artists"
+      #   url  = "portfolio"
       # [[params.footer.sitemap.link]]
       #   name = "About"
       #   url  = "about"
