@@ -8,7 +8,7 @@ author: 'Miranda Peak'
 artist: "Tony Murchison"
 website: "https://ko-fi.com/tonymurchison"
 titleWebsite: "Ko-fi"
-draft: false
+draft: true
 ---
 Tony Murchison’s *Foxtrot* takes a humorous twist by subverting expectations of the power dynamic between predator versus prey.\
 \

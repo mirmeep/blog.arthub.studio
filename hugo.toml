@@ -129,9 +129,9 @@ summarylength = 10
       [[params.footer.sitemap.link]]
         name = "Shop"
         url  = "shop-all"
-      [[params.footer.sitemap.link]]
-        name = "Blog"
-        url  = "blog"
+      # [[params.footer.sitemap.link]]
+      #   name = "Blog"
+      #   url  = "blog"
       [[params.footer.sitemap.link]]
         name = "Artists"
         url  = "portfolio"

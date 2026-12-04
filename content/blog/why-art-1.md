@@ -8,7 +8,7 @@ author: "Miranda Peak"
 artist: "[Artist name]"
 website: "[Artist website]"
 titleWebsite: "[Website name]"
-draft: false
+draft: true
 ---
 
 This is the first blog in the series Why Art? We will focus mainly on the importance of art in society and culture, where inspiration comes from, and various ways artists employ techniques to express themselves.
