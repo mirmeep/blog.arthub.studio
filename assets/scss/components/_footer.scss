@@ -88,3 +88,27 @@
     color: darken($color: $white, $amount: 10);
   }
 }
+
+.payment-options-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+/** For desktop */
+@media (min-width: 1280px) {
+  #payment-options {
+    max-width: 15%;
+    padding-top: 2em;
+  }
+}
+
+/** For mobile */
+@media (max-width: 1279px) { 
+  #payment-options {
+    max-width: 40%;
+    padding-top: 2em;
+  }
+}
