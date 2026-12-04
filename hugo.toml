@@ -99,7 +99,7 @@ summarylength = 10
     background_image     = "images/backgrounds/cta-background.jpg"
     title                = "Custom Graphic Design Services"
     primary_button       = "Request Quote"
-    primary_button_url   = "https://art-hub-studio-llc.checkoutpage.com/contact-form"
+    primary_button_url   = "/correspondence-form"
     secondary_button     = "Learn more"
     secondary_button_url = "about"
 
