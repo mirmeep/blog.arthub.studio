@@ -7,14 +7,13 @@
 @media (max-width: 1023px) {
   .site-contact {
     padding: 2em;
-    padding-top: 20em;
   }
 }
 
 /** For desktop */
 @media (min-width: 1024px) {
   .site-contact {
-    padding: 20em;
+    padding: 2em 20em;
   }
 }
 
