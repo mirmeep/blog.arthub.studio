@@ -1,0 +1,46 @@
+<div class="snipcart-product">
+  <h2 class="snipcart-product__name">{{ .name }}</h2>
+  {{ with .image }}
+    <img class="snipcart-product__image" src="{{ . }}" alt="">
+  {{ end }}
+  <p class="snipcart-product__description">{{ .description }}</p>
+  <div class="snipcart-product__button-container">
+    <div class="snipcart-product__price" id="{{ .id }}-price">${{ .price }}</div>
+    <button
+      id="{{ .id }}-btn"
+      class="snipcart-add-item snipcart-buy-button"
+      data-item-id="{{ .id }}"
+      data-item-name="{{ .name }}"
+      data-item-price="{{ .price }}"
+      data-item-url="{{ .product_url }}"
+      data-item-description="{{ .description }}"
+      data-item-custom1-name="{{ .size_variant }}"
+      data-item-custom1-options="{{ .size_variant_options }}">
+      Add to cart
+    </button>
+  </div>
+</div>
+
+<script>
+  sizeOptions = `{{ .size_variant_options }}`.split("|")
+  sizeOptions.forEach(size => {
+    select = document.getElementById('{{ .id }}-size');
+    option = document.createElement("option");
+    removePrice = size.includes('[') ? size.substring(0, size.indexOf('[')) : size; 
+		option.value = removePrice; 
+		option.text = removePrice;
+    priceIncrease = size.includes('[') ? size.substring(size.indexOf('+')+1, size.length-1) : 0;
+    option.setAttribute("data-price", priceIncrease)
+
+		select.add(option)
+  })
+	document.querySelector('#{{ .id }}-size').addEventListener('change', () => {
+		let size = document.querySelector('#{{ .id }}-size').value;
+		document.querySelector('#{{ .id }}-btn').setAttribute("data-item-custom1-value", size);
+
+    let variantPrice = document.querySelector('#{{ .id }}-size').selectedOptions[0].getAttribute('data-price')
+    let updatedPrice = (Number(variantPrice) + Number("{{ .price }}")).toFixed(2)
+    let updatedPriceText = "$" + updatedPrice
+    document.querySelector('#{{ .id }}-price').innerHTML = updatedPriceText
+  });
+</script>

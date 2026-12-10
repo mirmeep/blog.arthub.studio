@@ -1,0 +1,8 @@
+{{ define "main" }}
+{{- partial "under-construction" . -}}
+<div class="snipcart-products">
+    {{ range .Site.Data.products }}
+        {{- partial "product" . -}}
+    {{ end }}
+</div>
+{{ end }}

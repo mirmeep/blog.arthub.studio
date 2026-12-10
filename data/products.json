@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "name": "Christmas Coloring Poster",
+    "price": 18.96,
+    "image": "images/projects/project-thumb-four.jpg",
+    "description": "Christmas tabletop coloring poster.",
+    "customnName": "Frame Color",
+    "options": ["Small: 3'x3'", "Large: 5'x3'"],
+    "url": "https://arthub.studio/shop/"
+  },
+  {
+    "id": "2",
+    "name": "New Year Coloring Poster",
+    "price": 18.96,
+    "image": "images/projects/project-thumb-four.jpg",
+    "description": "New Year tabletop coloring poster.",
+    "customnName": "Frame Color",
+    "options": ["Small: 3'x3'", "Large: 5'x3'"],
+    "url": "https://arthub.studio/shop/"
+  },
+  {
+    "id": "3",
+    "name": "Halloween Coloring Poster",
+    "price": 18.96,
+    "image": "images/projects/project-thumb-four.jpg",
+    "description": "Halloween tabletop coloring poster.",
+    "customnName": "Frame Color",
+    "options": ["Small: 3'x3'", "Large: 5'x3'"],
+    "url": "https://arthub.studio/shop/"
+  }
+]
