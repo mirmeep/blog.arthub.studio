@@ -2,12 +2,10 @@
 
 <script>
     const expiration = new Date(`{{ .Site.Params.coupon.coupon_exp }}`);
-    console.log(expiration.toString())
     
     setInterval(() => {
         // TODO: Figure out a way to reuse the same object... what a waste of space, I hate JS
         const currentDate = new Date()
-        console.log(currentDate.toString())
 
         var mil = Math.abs(expiration - currentDate);
 
