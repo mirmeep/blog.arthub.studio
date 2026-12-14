@@ -3,8 +3,8 @@
     "id": "1",
     "name": "Christmas Coloring Poster",
     "price": 18.96,
-    "image": "images/projects/project-thumb-four.jpg",
-    "description": "Christmas tabletop coloring poster.",
+    "image": "/images/product-images/current/christmas-coloring-poster.webp",
+    "description": "Christmas tabletop coloring poster. For those with holiday spirit.",
     "customnName": "Frame Color",
     "options": ["Small: 3'x3'", "Large: 5'x3'"],
     "url": "https://arthub.studio/shop/"
@@ -13,8 +13,8 @@
     "id": "2",
     "name": "New Year Coloring Poster",
     "price": 18.96,
-    "image": "images/projects/project-thumb-four.jpg",
-    "description": "New Year tabletop coloring poster.",
+    "image": "/images/product-images/current/new-years-coloring-poster.webp",
+    "description": "New Year tabletop coloring poster. Start the new year right.",
     "customnName": "Frame Color",
     "options": ["Small: 3'x3'", "Large: 5'x3'"],
     "url": "https://arthub.studio/shop/"
@@ -23,8 +23,58 @@
     "id": "3",
     "name": "Halloween Coloring Poster",
     "price": 18.96,
-    "image": "images/projects/project-thumb-four.jpg",
-    "description": "Halloween tabletop coloring poster.",
+    "image": "/images/product-images/current/halloween-coloring-poster.webp",
+    "description": "Halloween tabletop coloring poster. BOO!",
+    "customnName": "Frame Color",
+    "options": ["Small: 3'x3'", "Large: 5'x3'"],
+    "url": "https://arthub.studio/shop/"
+  },
+  {
+    "id": "4",
+    "name": "Instruments Coloring Poster",
+    "price": 18.96,
+    "image": "/images/product-images/current/instruments-coloring-poster.webp",
+    "description": "Instruments tabletop coloring poster. Let your inner musician run wild.",
+    "customnName": "Frame Color",
+    "options": ["Small: 3'x3'", "Large: 5'x3'"],
+    "url": "https://arthub.studio/shop/"
+  },
+  {
+    "id": "5",
+    "name": "Valentine's Day Coloring Poster",
+    "price": 18.96,
+    "image": "/images/product-images/current/valentines-coloring-poster.webp",
+    "description": "Valentine's Day tabletop coloring poster. Perfect activity with that special someone.",
+    "customnName": "Frame Color",
+    "options": ["Small: 3'x3'", "Large: 5'x3'"],
+    "url": "https://arthub.studio/shop/"
+  },
+  {
+    "id": "6",
+    "name": "St. Patrick's Day Coloring Poster",
+    "price": 18.96,
+    "image": "/images/product-images/current/st-patricks-coloring-poster.webp",
+    "description": "St. Patrick's Day tabletop coloring poster. Feeling lucky?",
+    "customnName": "Frame Color",
+    "options": ["Small: 3'x3'", "Large: 5'x3'"],
+    "url": "https://arthub.studio/shop/"
+  },
+  {
+    "id": "7",
+    "name": "Mother's Day Coloring Poster",
+    "price": 18.96,
+    "image": "/images/product-images/current/mothers-day-coloring-poster.webp",
+    "description": "Mother's Day tabletop coloring poster. The perfect activity with mom!",
+    "customnName": "Frame Color",
+    "options": ["Small: 3'x3'", "Large: 5'x3'"],
+    "url": "https://arthub.studio/shop/"
+  },
+  {
+    "id": "8",
+    "name": "Easter Coloring Poster",
+    "price": 18.96,
+    "image": "/images/product-images/current/easter-coloring-poster.webp",
+    "description": "Easter tabletop coloring poster. Hop Hop Hop!",
     "customnName": "Frame Color",
     "options": ["Small: 3'x3'", "Large: 5'x3'"],
     "url": "https://arthub.studio/shop/"

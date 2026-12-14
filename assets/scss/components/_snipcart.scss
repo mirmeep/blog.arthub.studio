@@ -141,7 +141,7 @@
 	grid-template-columns: 3fr 1fr 1fr
 }
 
-@media(max-width: 600px) {
+@media(max-width: 1200px) {
 	.snipcart-product:nth-of-type(odd) {
 		grid-template-areas: 
 			"image        image      " 
@@ -158,7 +158,7 @@
 	}
 }
 
-@media(max-width: 600px) {
+@media(max-width: 1200px) {
 	.snipcart-product {
 		grid-template-areas: 
 			"image        image      " 
@@ -172,6 +172,17 @@
 	.snipcart-product img {
 		width: 100%;
 		margin-bottom: 30px
+	}
+}
+
+
+@media(max-width: 800px) {
+	.snipcart-products {
+		padding: 2em;
+	}
+
+	.snipcart-product {
+		padding-bottom: 2em;
 	}
 }
 
